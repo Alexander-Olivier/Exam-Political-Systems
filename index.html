@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Study Guide - Comparative Politics</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a15 0%, #1a1a2e 100%);
+            color: #eee;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 30px 0;
+            margin-bottom: 30px;
+            border-bottom: 2px solid rgba(243, 156, 18, 0.3);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            background: linear-gradient(90deg, #f39c12, #e74c3c, #9b59b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #888;
+            font-size: 1.2rem;
+        }
+        
+        /* Navigation */
+        .nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            padding: 15px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 15px;
+        }
+        
+        .nav a {
+            color: #f39c12;
+            text-decoration: none;
+            padding: 8px 16px;
+            background: rgba(243, 156, 18, 0.1);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+        }
+        
+        .nav a:hover {
+            background: rgba(243, 156, 18, 0.3);
+        }
+        
+        /* Section Styling */
+        .section {
+            background: rgba(255,255,255,0.03);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-left: 5px solid;
+        }
+        
+        .section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .section h2 .emoji {
+            font-size: 2rem;
+        }
+        
+        /* Color Schemes */
+        .section-blue { border-color: #3498db; }
+        .section-blue h2 { color: #3498db; }
+        
+        .section-green { border-color: #2ecc71; }
+        .section-green h2 { color: #2ecc71; }
+        
+        .section-orange { border-color: #f39c12; }
+        .section-orange h2 { color: #f39c12; }
+        
+        .section-purple { border-color: #9b59b6; }
+        .section-purple h2 { color: #9b59b6; }
+        
+        .section-red { border-color: #e74c3c; }
+        .section-red h2 { color: #e74c3c; }
+        
+        .section-teal { border-color: #1abc9c; }
+        .section-teal h2 { color: #1abc9c; }
+        
+        /* Three Systems Grid */
+        .three-systems {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .system-card {
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+        }
+        
+        .system-card.presidential {
+            background: linear-gradient(135deg, rgba(231,76,60,0.2), rgba(192,57,43,0.1));
+            border: 2px solid #e74c3c;
+        }
+        
+        .system-card.parliamentary {
+            background: linear-gradient(135deg, rgba(52,152,219,0.2), rgba(41,128,185,0.1));
+            border: 2px solid #3498db;
+        }
+        
+        .system-card.semi {
+            background: linear-gradient(135deg, rgba(155,89,182,0.2), rgba(142,68,173,0.1));
+            border: 2px solid #9b59b6;
+        }
+        
+        .system-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+        }
+        
+        .system-card .country {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+        
+        .system-card .keyword {
+            display: inline-block;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+        
+        .presidential .keyword { background: #e74c3c; }
+        .parliamentary .keyword { background: #3498db; }
+        .semi .keyword { background: #9b59b6; }
+        
+        .system-card ul {
+            text-align: left;
+            list-style: none;
+        }
+        
+        .system-card li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.95rem;
+        }
+        
+        .system-card li:last-child {
+            border-bottom: none;
+        }
+        
+        /* Tables */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+        
+        .data-table th, .data-table td {
+            padding: 12px 15px;
+            border: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+        }
+        
+        .data-table th {
+            background: rgba(255,255,255,0.1);
+            font-weight: bold;
+        }
+        
+        .data-table td:first-child {
+            text-align: left;
+            font-weight: bold;
+            background: rgba(255,255,255,0.03);
+        }
+        
+        .data-table tr:nth-child(even) {
+            background: rgba(255,255,255,0.02);
+        }
+        
+        .data-table .main-row {
+            background: rgba(46, 204, 113, 0.15) !important;
+        }
+        
+        .data-table th.pres { background: #c0392b; }
+        .data-table th.parl { background: #2471a3; }
+        .data-table th.usa { background: #c0392b; }
+        .data-table th.uk { background: #2471a3; }
+        .data-table th.germany { background: #b7950b; color: #000; }
+        .data-table th.france { background: #7d3c98; }
+        
+        /* Memory Tip Box */
+        .memory-tip {
+            background: linear-gradient(90deg, rgba(241,196,15,0.15), rgba(243,156,18,0.1));
+            border-radius: 12px;
+            padding: 15px 20px;
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border-left: 4px solid #f1c40f;
+        }
+        
+        .memory-tip .icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        
+        .memory-tip strong {
+            color: #f1c40f;
+        }
+        
+        /* Quote Box */
+        .quote {
+            background: rgba(241,196,15,0.1);
+            border-left: 4px solid #f1c40f;
+            padding: 20px;
+            margin: 20px 0;
+            font-style: italic;
+            font-size: 1.1rem;
+            border-radius: 0 12px 12px 0;
+        }
+        
+        .quote .author {
+            text-align: right;
+            font-style: normal;
+            font-weight: bold;
+            color: #f1c40f;
+            margin-top: 10px;
+        }
+        
+        /* Key Point */
+        .key-point {
+            background: rgba(46, 204, 113, 0.15);
+            border: 1px solid #2ecc71;
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin: 15px 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        
+        .key-point .icon {
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+        
+        .key-point strong {
+            color: #2ecc71;
+        }
+        
+        /* Diagram Box */
+        .diagram-box {
+            background: rgba(0,0,0,0.3);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .flow-diagram {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .flow-box {
+            padding: 15px 25px;
+            border-radius: 10px;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .flow-arrow {
+            font-size: 1.8rem;
+            color: #f39c12;
+        }
+        
+        /* Scholar Cards */
+        .scholar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .scholar-card {
+            background: rgba(255,255,255,0.03);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .scholar-header {
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .scholar-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            flex-shrink: 0;
+        }
+        
+        .scholar-header h3 {
+            font-size: 1.3rem;
+            margin-bottom: 3px;
+        }
+        
+        .scholar-header .tagline {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        .scholar-content {
+            padding: 0 20px 20px 20px;
+        }
+        
+        .scholar-content p {
+            color: #ccc;
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+        
+        .scholar-content ul {
+            list-style: none;
+            font-size: 0.9rem;
+        }
+        
+        .scholar-content li {
+            padding: 6px 0;
+            color: #bbb;
+        }
+        
+        .scholar-content li strong {
+            color: #fff;
+        }
+        
+        /* Scholar Color Schemes */
+        .scholar-easton .scholar-header { background: linear-gradient(135deg, #27ae60, #2ecc71); }
+        .scholar-easton .scholar-avatar { background: #1e8449; }
+        
+        .scholar-duverger .scholar-header { background: linear-gradient(135deg, #8e44ad, #9b59b6); }
+        .scholar-duverger .scholar-avatar { background: #6c3483; }
+        
+        .scholar-lijphart .scholar-header { background: linear-gradient(135deg, #2980b9, #3498db); }
+        .scholar-lijphart .scholar-avatar { background: #1a5276; }
+        
+        .scholar-montesquieu .scholar-header { background: linear-gradient(135deg, #c0392b, #e74c3c); }
+        .scholar-montesquieu .scholar-avatar { background: #922b21; }
+        
+        .scholar-acton .scholar-header { background: linear-gradient(135deg, #d4ac0d, #f1c40f); color: #000; }
+        .scholar-acton .scholar-avatar { background: #b7950b; }
+        
+        .scholar-sartori .scholar-header { background: linear-gradient(135deg, #d35400, #e67e22); }
+        .scholar-sartori .scholar-avatar { background: #a04000; }
+        
+        .scholar-rae .scholar-header { background: linear-gradient(135deg, #16a085, #1abc9c); }
+        .scholar-rae .scholar-avatar { background: #0e6655; }
+        
+        .scholar-meny .scholar-header { background: linear-gradient(135deg, #5d6d7e, #85929e); }
+        .scholar-meny .scholar-avatar { background: #2e4053; }
+        
+        .scholar-locke .scholar-header { background: linear-gradient(135deg, #7b7d7d, #aab7b8); color: #000; }
+        .scholar-locke .scholar-avatar { background: #515a5a; }
+        
+        .scholar-aristotle .scholar-header { background: linear-gradient(135deg, #4a235a, #6c3483); }
+        .scholar-aristotle .scholar-avatar { background: #311b47; }
+        
+        /* Two Models Side by Side */
+        .two-models {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .model-box {
+            border-radius: 15px;
+            padding: 25px;
+        }
+        
+        .model-box.majoritarian {
+            background: linear-gradient(135deg, rgba(231,76,60,0.15), rgba(192,57,43,0.1));
+            border: 2px solid #e74c3c;
+        }
+        
+        .model-box.consensual {
+            background: linear-gradient(135deg, rgba(46,204,113,0.15), rgba(39,174,96,0.1));
+            border: 2px solid #2ecc71;
+        }
+        
+        .model-box h3 {
+            text-align: center;
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+        
+        .model-box .question {
+            text-align: center;
+            font-style: italic;
+            color: #aaa;
+            margin-bottom: 15px;
+        }
+        
+        .dimension {
+            background: rgba(0,0,0,0.2);
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 12px;
+        }
+        
+        .dimension h4 {
+            color: #f39c12;
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+        
+        .dimension ul {
+            list-style: none;
+            font-size: 0.9rem;
+        }
+        
+        .dimension li {
+            padding: 4px 0;
+            color: #ccc;
+        }
+        
+        .dimension li::before {
+            content: "→ ";
+            color: #f39c12;
+        }
+        
+        .model-examples {
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+        
+        /* France Powers */
+        .france-powers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .power-box {
+            border-radius: 15px;
+            padding: 20px;
+        }
+        
+        .power-box.without {
+            background: rgba(155, 89, 182, 0.15);
+            border: 2px solid #9b59b6;
+        }
+        
+        .power-box.with {
+            background: rgba(52, 152, 219, 0.15);
+            border: 2px solid #3498db;
+        }
+        
+        .power-box h4 {
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .power-box ul {
+            list-style: none;
+            font-size: 0.9rem;
+        }
+        
+        .power-box li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .power-box li::before {
+            content: "✦ ";
+            color: #f39c12;
+        }
+        
+        .power-box li:last-child {
+            border-bottom: none;
+        }
+        
+        /* Quick Facts Grid */
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .facts-box {
+            background: rgba(0,0,0,0.2);
+            border-radius: 12px;
+            padding: 20px;
+        }
+        
+        .facts-box h4 {
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+        }
+        
+        .facts-box ul {
+            list-style: none;
+            font-size: 0.9rem;
+        }
+        
+        .facts-box li {
+            padding: 6px 0;
+            color: #ccc;
+        }
+        
+        /* Key Facts Badges */
+        .key-fact {
+            display: inline-block;
+            background: rgba(46, 204, 113, 0.2);
+            border: 1px solid #2ecc71;
+            border-radius: 8px;
+            padding: 5px 12px;
+            margin: 5px;
+            font-size: 0.85rem;
+        }
+        
+        /* Bicephalic Box */
+        .bicephalic-box {
+            text-align: center;
+            padding: 25px;
+            background: rgba(0,0,0,0.3);
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        
+        .bicephalic-box h4 {
+            color: #9b59b6;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .bicephalic-box .leaders {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+        
+        .bicephalic-box .note {
+            color: #888;
+            font-size: 0.95rem;
+        }
+        
+        /* Summary Table */
+        .summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.9rem;
+        }
+        
+        .summary-table th, .summary-table td {
+            padding: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .summary-table th {
+            background: #f39c12;
+            color: #000;
+            text-align: left;
+        }
+        
+        .summary-table td:first-child {
+            font-weight: bold;
+            color: #f39c12;
+        }
+        
+        .summary-table tr:nth-child(even) {
+            background: rgba(255,255,255,0.03);
+        }
+        
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .footer .crown {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        
+        /* Print Optimization */
+        @media print {
+            body {
+                background: white;
+                color: black;
+            }
+            .section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            .nav {
+                display: none;
+            }
+        }
+        
+        /* Responsive */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            .section {
+                padding: 20px;
+            }
+            .flow-diagram {
+                flex-direction: column;
+            }
+            .flow-arrow {
+                transform: rotate(90deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>📚 Complete Study Guide</h1>
+        <p class="subtitle">Comparative Politics and Institutions — Professor Naumescu</p>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="nav">
+        <a href="#systems">🏛️ 3 Systems</a>
+        <a href="#criteria">📊 Lijphart's Criteria</a>
+        <a href="#semi">🇫🇷 Semi-Presidentialism</a>
+        <a href="#scholars">👨‍🏫 Key Scholars</a>
+        <a href="#models">⚖️ Democracy Models</a>
+        <a href="#countries">🌍 Countries</a>
+        <a href="#facts">⚡ Quick Facts</a>
+    </nav>
+
+    <!-- SECTION 1: THE THREE POLITICAL SYSTEMS -->
+    <div id="systems" class="section section-blue">
+        <h2><span class="emoji">🏛️</span> The THREE Political Systems</h2>
+        
+        <div class="three-systems">
+            <div class="system-card presidential">
+                <h3>🦅 PRESIDENTIAL</h3>
+                <p class="country">Model: USA</p>
+                <span class="keyword">RIGIDITY</span>
+                <ul>
+                    <li>🗳️ President elected by PEOPLE</li>
+                    <li>👤 Accountable to PEOPLE</li>
+                    <li>☝️ UNIPERSONAL decisions</li>
+                    <li>🚫 Cannot dissolve parliament</li>
+                    <li>👔 President = Head of State + Government</li>
+                    <li>🔒 Fixed term (hard to remove)</li>
+                </ul>
+            </div>
+            
+            <div class="system-card semi">
+                <h3>🇫🇷 SEMI-PRESIDENTIAL</h3>
+                <p class="country">Model: FRANCE</p>
+                <span class="keyword">COMBINATION</span>
+                <ul>
+                    <li>🗳️ President elected by PEOPLE</li>
+                    <li>🏛️ Government → accountable to PARLIAMENT</li>
+                    <li>👥 BICEPHALIC executive (dual)</li>
+                    <li>✅ Can dissolve parliament</li>
+                    <li>👔 President + Prime Minister</li>
+                    <li>⚖️ Variable presidential power</li>
+                </ul>
+            </div>
+            
+            <div class="system-card parliamentary">
+                <h3>🇬🇧 PARLIAMENTARY</h3>
+                <p class="country">Model: UK</p>
+                <span class="keyword">FLEXIBILITY</span>
+                <ul>
+                    <li>🗳️ PM elected by PARLIAMENT</li>
+                    <li>🏛️ Accountable to PARLIAMENT</li>
+                    <li>👥 COLLEGIAL decisions</li>
+                    <li>✅ Can dissolve parliament</li>
+                    <li>👔 Separate Head of State & PM</li>
+                    <li>🔓 Can be dismissed anytime</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="memory-tip">
+            <span class="icon">💡</span>
+            <span>In practice, only <strong>USA</strong> (presidential) and <strong>UK</strong> (parliamentary) are pure examples. Most countries fall in between → <strong>semi-presidential</strong>!</span>
+        </div>
+    </div>
+
+    <!-- SECTION 2: LIJPHART'S 6 CRITERIA -->
+    <div id="criteria" class="section section-orange">
+        <h2><span class="emoji">📊</span> Lijphart's 6 Criteria for Comparison</h2>
+        
+        <table class="data-table">
+            <tr>
+                <th style="background: #f39c12; color: #000;">Criterion</th>
+                <th class="pres">🦅 PRESIDENTIAL</th>
+                <th class="parl">🇬🇧 PARLIAMENTARY</th>
+            </tr>
+            <tr class="main-row">
+                <td>1️⃣ ACCOUNTABILITY</td>
+                <td>To THE PEOPLE</td>
+                <td>To THE PARLIAMENT</td>
+            </tr>
+            <tr class="main-row">
+                <td>2️⃣ DESIGNATION</td>
+                <td>Universal vote</td>
+                <td>Parliament vote</td>
+            </tr>
+            <tr class="main-row">
+                <td>3️⃣ DECISION-MAKING</td>
+                <td>UNIPERSONAL (president alone)</td>
+                <td>COLLEGIAL (cabinet together)</td>
+            </tr>
+            <tr>
+                <td>4️⃣ Dual membership</td>
+                <td>❌ NO — only one body</td>
+                <td>✅ YES — both allowed</td>
+            </tr>
+            <tr>
+                <td>5️⃣ Dissolve parliament</td>
+                <td>❌ CANNOT</td>
+                <td>✅ CAN</td>
+            </tr>
+            <tr>
+                <td>6️⃣ Executive structure</td>
+                <td>SINGLE — president is both</td>
+                <td>DUAL — separate roles</td>
+            </tr>
+        </table>
+        
+        <div class="memory-tip">
+            <span class="icon">🧠</span>
+            <span>Remember the 3 MAIN criteria: <strong>A-D-D</strong> = <strong>A</strong>ccountability, <strong>D</strong>esignation, <strong>D</strong>ecision-making (rows highlighted in green!)</span>
+        </div>
+    </div>
+
+    <!-- SECTION 3: SEMI-PRESIDENTIALISM -->
+    <div id="semi" class="section section-purple">
+        <h2><span class="emoji">🇫🇷</span> Semi-Presidentialism (Duverger)</h2>
+        
+        <p style="margin-bottom: 20px; color: #ccc;">
+            <strong>Maurice Duverger</strong> (1980s) introduced this concept because most countries didn't fit the presidential/parliamentary divide. 
+            It combines: <strong>universal election of president</strong> (from presidentialism) + <strong>government accountable to parliament</strong> (from parliamentarism).
+        </p>
+        
+        <div class="bicephalic-box">
+            <h4>BICEPHALIC (DUAL) EXECUTIVE</h4>
+            <p class="leaders">👤 <strong>PRESIDENT</strong> &nbsp;&nbsp;+&nbsp;&nbsp; 👔 <strong>PRIME MINISTER</strong></p>
+            <p class="note">Lijphart's question: "Who is the REAL chief of the executive?" → Depends on the country!</p>
+        </div>
+        
+        <div class="france-powers">
+            <div class="power-box without">
+                <h4 style="color: #9b59b6;">🔓 WITHOUT Countersignature</h4>
+                <p style="text-align: center; color: #888; margin-bottom: 15px; font-size: 0.9rem;">(President acts ALONE)</p>
+                <ul>
+                    <li>Naming the Prime Minister</li>
+                    <li>Calling a REFERENDUM</li>
+                    <li>DISSOLVING National Assembly</li>
+                    <li>EXCEPTIONAL powers in crisis</li>
+                    <li>President of Superior Council of Judiciary</li>
+                </ul>
+            </div>
+            
+            <div class="power-box with">
+                <h4 style="color: #3498db;">🔐 Other Presidential Powers</h4>
+                <p style="text-align: center; color: #888; margin-bottom: 15px; font-size: 0.9rem;">(Shared / ceremonial)</p>
+                <ul>
+                    <li>Foreign policy representative</li>
+                    <li>President of Council of Ministers</li>
+                    <li>Promulgation of laws + veto</li>
+                    <li>Chief of army</li>
+                    <li>Right of pardon</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="key-point">
+            <span class="icon">⚠️</span>
+            <span>In France: One person <strong>CANNOT</strong> be in Government AND Parliament at the same time!</span>
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <p style="color: #888; margin-bottom: 10px;">Other semi-presidential countries:</p>
+            <span class="key-fact">🇵🇹 Portugal</span>
+            <span class="key-fact">🇫🇮 Finland</span>
+            <span class="key-fact">🇦🇹 Austria</span>
+            <span class="key-fact">🇵🇱 Poland</span>
+            <span class="key-fact">🇷🇴 Romania</span>
+        </div>
+    </div>
+
+    <!-- SECTION 4: KEY SCHOLARS -->
+    <div id="scholars" class="section section-teal">
+        <h2><span class="emoji">👨‍🏫</span> Key Scholars Explained</h2>
+        
+        <div class="scholar-grid">
+            <!-- DAVID EASTON -->
+            <div class="scholar-card scholar-easton">
+                <div class="scholar-header">
+                    <div class="scholar-avatar">🔄</div>
+                    <div>
+                        <h3>David Easton</h3>
+                        <span class="tagline">Political System (1953)</span>
+                    </div>
+                </div>
+                <div class="scholar-content">
+                    <p><strong>What he did:</strong> Coined the concept of "political system" — borrowed from natural sciences. Before him, political science focused on "the state." Easton said: the political system is MORE than just the state.</p>
+                    <p><strong>The Feedback Model:</strong></p>
+                    <ul>
+                        <li><strong>INPUTS:</strong> Demands + Support from society</li>
+                        <li><strong>SYSTEM:</strong> Processes these inputs</li>
+                        <li><strong>OUTPUTS:</strong> Decisions + Actions</li>
+                        <li><strong>FEEDBACK:</strong> Outputs → affect environment → new inputs</li>
+                    </ul>
+                    <p style="color: #2ecc71; margin-top: 10px;"><strong>⚠️ EXAM TIP:</strong> Demands & Support are INPUTS, not feedback!</p>
+                </div>
+            </div>
+            
+            <!-- MAURICE DUVERGER -->
+            <div class="scholar-card scholar-duverger">
+                <div class="scholar-header">
+                    <div class="scholar-avatar">🇫🇷</div>
+                    <div>
+                        <h3>Maurice Duverger</h3>
+                        <span class="tagline">Semi-Presidentialism (1980s)</span>
+                    </div>
+                </div>
+                <div class="scholar-content">
+                    <p><strong>Problem he solved:</strong> Most countries didn't fit presidential OR parliamentary models. France had a directly elected president BUT government accountable to parliament.</p>
+                    <p><strong>His solution:</strong> A THIRD type — semi-presidentialism!</p>
+                    <ul>
+                        <li><strong>Combines:</strong> Universal election (presidential) + Parliament accountability (parliamentary)</li>
+                        <li><strong>Key feature:</strong> BICEPHALIC executive (President + PM)</li>
+                        <li><strong>Model country:</strong> France (Fifth Republic)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- AREND LIJPHART -->
+            <div class="scholar-card scholar-lijphart">
+                <div class="scholar-header">
+                    <div class="scholar-avatar">📊</div>
+                    <div>
+                        <h3>Arend Lijphart</h3>
+                        <span class="tagline">Master of Comparisons</span>
+                    </div>
+                </div>
+                <div class="scholar-content">
+                    <p><strong>Two major contributions:</strong></p>
+                    <ul>
+                        <li><strong>6 Criteria</strong> for comparing Presidential vs Parliamentary (3 main: A-D-D = Accountability, Designation, Decision-making)</li>
+                        <li><strong>2 Models of Democracy:</strong> Majoritarian ("majority rules") vs Consensual ("as many as possible")</li>
+                    </ul>
+                    <p><strong>Also asked:</strong> In semi-presidentialism, who is the REAL chief of executive?</p>
+                </div>
+            </div>
+            
+            <!-- MONTESQUIEU -->
+            <div class="scholar-card scholar-montesquieu">
+                <div class="scholar-header">
+                    <div class="scholar-avatar">⚖️</div>
+                    <div>
+                        <h3>Montesquieu</h3>
+                        <span class="tagline">Separation of Powers (1748)</span>
+                    </div>
+                </div>
+                <div class="scholar-content">
+                    <p><strong>The revolutionary idea:</strong> Power must be divided into THREE separate branches to prevent tyranny:</p>
+                    <ul>
+                        <li><strong>EXECUTIVE:</strong> Enforces laws</li>
+                        <li><strong>LEGISLATIVE:</strong> Makes laws</li>
+                        <li><strong>JUDICIARY:</strong> Interprets laws</li>
+                    </ul>
+                    <p style="color: #f1948a; margin-top: 10px;"><em>"When the legislative and executive powers are united... there can be no liberty."</em></p>
+                </div>
+            </div>
+            
+            <!-- LORD ACTON -->
+            <div class="scholar-card scholar-acton">
+                <div class="scholar-header">
+                    <div class="scholar-avatar">👑</div>
+                    <div>
+                        <h3>Lord Acton</h3>
+                        <span class="tagline">"Power Corrupts" (19th c.)</span>
+                    </div>
+                </div>
+                <div class="scholar-content">
+                    <p style="font-style: italic; color: #f1c40f; margin-bottom: 15px;">"Power tends to corrupt, and absolute power corrupts absolutely."</p>
+                    <p><strong>What it means:</strong></p>
+                    <ul>
+                        <li>MORE power → MORE likely to abuse it</li>
+                        <li>UNLIMITED power → CERTAIN corruption</li>
+                        <li>Therefore: Power must be LIMITED</li>
+                    </ul>
+                    <p>This SUPPORTS Montesquieu — explains WHY we need separation of powers!</p>
+                </div>
+            </div>
+            
+            <!-- GIOVANNI SARTORI -->
+            <div class="scholar-card scholar-sartori">
+                <div class="scholar-header">
+                    <div class="scholar-avatar">🎭</div>
+                    <div>
+                        <h3>Giovanni Sartori</h3>
+                        <span class="tagline">Party System Classification</span>
+                    </div>
+                </div>
+                <div class="scholar-content">
+                    <p><strong>Classified party systems into 6 types:</strong></p>
+                    <ul>
+                        <li><strong>1. One-party:</strong> Only one allowed (USSR)</li>
+                        <li><strong>2. Hegemon party:</strong> One dominates (Mexico, Japan)</li>
+                        <li><strong>3. Dominant party:</strong> One usually wins (Sweden)</li>
+                        <li><strong>4. Two-party:</strong> Two alternate (USA, UK)</li>
+                        <li><strong>5. Moderate pluralism:</strong> 3-5 parties, centripetal (Germany)</li>
+                        <li><strong>6. Polarized pluralism:</strong> 5+, centrifugal (France, Italy)</li>
+                    </ul>
+                    <p style="color: #f5b041;"><strong>Memory: S</strong>artori = <strong>S</strong>ystems of parties</p>
+                </div>
+            </div>
+            
+            <!-- DOUGLAS W. RAE -->
+            <div class="scholar-card scholar-rae">
+                <div class="scholar-header">
+                    <div class="scholar-avatar">🗳️</div>
+                    <div>
+                        <h3>Douglas W. Rae</h3>
+                        <span class="tagline">Electoral System Traits</span>
+                    </div>
+                </div>
+                <div class="scholar-content">
+                    <p><strong>Universal truths about ALL electoral systems:</strong></p>
+                    <ul>
+                        <li>ALL generate <strong>DISPROPORTIONATE</strong> results</li>
+                        <li>ALL <strong>REDUCE</strong> the number of parties</li>
+                        <li>ALL can <strong>"FABRICATE"</strong> a parliamentary majority</li>
+                        <li>These tendencies are <strong>BIGGER</strong> in majoritarian systems</li>
+                    </ul>
+                    <p style="color: #76d7c4;"><strong>Memory: R</strong>ae = <strong>R</strong>ules of elections</p>
+                </div>
+            </div>
+            
+            <!-- YVES MENY -->
+            <div class="scholar-card scholar-meny">
+                <div class="scholar-header">
+                    <div class="scholar-avatar">🌱</div>
+                    <div>
+                        <h3>Yves Meny</h3>
+                        <span class="tagline">Party Origins</span>
+                    </div>
+                </div>
+                <div class="scholar-content">
+                    <p><strong>Two origins of political parties:</strong></p>
+                    <ul>
+                        <li><strong>DEMOCRATIC parties:</strong> From American & French Revolutions → compete for power following democratic rules → liberal democracies</li>
+                        <li><strong>TOTALITARIAN parties:</strong> From Bolshevik Revolution (1917) → monopolize power → one-party states</li>
+                    </ul>
+                    <p style="color: #aab7b8;"><strong>Memory: M</strong>eny = <strong>M</strong>other of parties (origins)</p>
+                </div>
+            </div>
+            
+            <!-- JOHN LOCKE -->
+            <div class="scholar-card scholar-locke">
+                <div class="scholar-header">
+                    <div class="scholar-avatar">📜</div>
+                    <div>
+                        <h3>John Locke</h3>
+                        <span class="tagline">Political Contract (17th c.)</span>
+                    </div>
+                </div>
+                <div class="scholar-content">
+                    <p><strong>Key contributions (before Montesquieu):</strong></p>
+                    <ul>
+                        <li><strong>Political Contract:</strong> Government = contract between rulers and people</li>
+                        <li><strong>Limitation of Power:</strong> The BASIS for this contract</li>
+                        <li>Distinguished: Federative, Executive, Legislative (judiciary was in legislative)</li>
+                    </ul>
+                    <p>Evolution: Locke → Montesquieu → American Constitution</p>
+                </div>
+            </div>
+            
+            <!-- ARISTOTLE -->
+            <div class="scholar-card scholar-aristotle">
+                <div class="scholar-header">
+                    <div class="scholar-avatar">🏛️</div>
+                    <div>
+                        <h3>Aristotle</h3>
+                        <span class="tagline">Ancient Pioneer (4th c. BC)</span>
+                    </div>
+                </div>
+                <div class="scholar-content">
+                    <p><strong>The FIRST to recognize government has different functions:</strong></p>
+                    <ul>
+                        <li><strong>Deliberative bodies:</strong> Discuss and decide (legislature)</li>
+                        <li><strong>Judiciary bodies:</strong> Judge disputes</li>
+                        <li><strong>Magistral bodies:</strong> Execute decisions</li>
+                    </ul>
+                    <p>Over 2,000 years ago — the seed of separation of powers!</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- QUICK REFERENCE TABLE -->
+        <h3 style="margin-top: 30px; margin-bottom: 15px; color: #f39c12;">⚡ Quick Reference: Who Said What</h3>
+        <table class="summary-table">
+            <tr>
+                <th>Scholar</th>
+                <th>Remember For</th>
+                <th>Memory Trick</th>
+            </tr>
+            <tr>
+                <td>David Easton</td>
+                <td>Political System + Feedback Model (1953)</td>
+                <td>E = Everything is a system</td>
+            </tr>
+            <tr>
+                <td>Maurice Duverger</td>
+                <td>Semi-Presidentialism (1980s)</td>
+                <td>D = Dual executive</td>
+            </tr>
+            <tr>
+                <td>Arend Lijphart</td>
+                <td>6 Criteria + Majoritarian vs Consensual</td>
+                <td>L = Lists and comparisons</td>
+            </tr>
+            <tr>
+                <td>Montesquieu</td>
+                <td>Separation of Powers (Exec/Leg/Jud)</td>
+                <td>M = "no liberty" quote</td>
+            </tr>
+            <tr>
+                <td>Lord Acton</td>
+                <td>"Power corrupts..." quote</td>
+                <td>A = Absolute power</td>
+            </tr>
+            <tr>
+                <td>Giovanni Sartori</td>
+                <td>Party System Classification (6 types)</td>
+                <td>S = Systems of parties</td>
+            </tr>
+            <tr>
+                <td>Douglas W. Rae</td>
+                <td>Electoral System Traits</td>
+                <td>R = Rules of elections</td>
+            </tr>
+            <tr>
+                <td>Yves Meny</td>
+                <td>Party Origins (democratic vs totalitarian)</td>
+                <td>M = Mother of parties</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SECTION 5: MODELS OF DEMOCRACY -->
+    <div id="models" class="section section-red">
+        <h2><span class="emoji">⚖️</span> Lijphart's Models of Democracy</h2>
+        
+        <div class="two-models">
+            <div class="model-box majoritarian">
+                <h3 style="color: #e74c3c;">🔴 MAJORITARIAN</h3>
+                <p class="question">"The MAJORITY rules"</p>
+                
+                <div class="dimension">
+                    <h4>Executive-Parties Dimension</h4>
+                    <ul>
+                        <li>ONE-party cabinets</li>
+                        <li>Executive DOMINATES</li>
+                        <li>TWO-party system</li>
+                        <li>Majoritarian electoral system</li>
+                        <li>Pluralist interest groups</li>
+                    </ul>
+                </div>
+                
+                <div class="dimension">
+                    <h4>Unitary-Federal Dimension</h4>
+                    <ul>
+                        <li>CENTRALIZED, unitary governance</li>
+                        <li>UNICAMERAL parliament</li>
+                        <li>FLEXIBLE constitution</li>
+                        <li>Parliament = final say</li>
+                        <li>DEPENDENT central bank</li>
+                    </ul>
+                </div>
+                
+                <p class="model-examples" style="color: #e74c3c;">🇬🇧 UK, 🇺🇸 USA, 🇨🇦 Canada, 🇦🇺 Australia, 🇳🇿 New Zealand</p>
+            </div>
+            
+            <div class="model-box consensual">
+                <h3 style="color: #2ecc71;">🟢 CONSENSUAL</h3>
+                <p class="question">"As MANY as possible"</p>
+                
+                <div class="dimension">
+                    <h4>Executive-Parties Dimension</h4>
+                    <ul>
+                        <li>MULTI-party coalitions</li>
+                        <li>Executive-legislative BALANCE</li>
+                        <li>MULTI-party system</li>
+                        <li>Proportional representation</li>
+                        <li>Corporatist coordination</li>
+                    </ul>
+                </div>
+                
+                <div class="dimension">
+                    <h4>Unitary-Federal Dimension</h4>
+                    <ul>
+                        <li>DECENTRALIZED, federal governance</li>
+                        <li>BICAMERAL parliament</li>
+                        <li>RIGID constitution</li>
+                        <li>Constitutional court review</li>
+                        <li>INDEPENDENT central bank</li>
+                    </ul>
+                </div>
+                
+                <p class="model-examples" style="color: #2ecc71;">🇩🇪 Germany, 🇧🇪 Belgium, 🇨🇭 Switzerland, 🇷🇴 Romania, 🇪🇺 EU</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 6: COUNTRY COMPARISON -->
+    <div id="countries" class="section section-blue">
+        <h2><span class="emoji">🌍</span> Country Quick Reference</h2>
+        
+        <table class="data-table">
+            <tr>
+                <th></th>
+                <th class="usa">🇺🇸 USA</th>
+                <th class="uk">🇬🇧 UK</th>
+                <th class="germany">🇩🇪 Germany</th>
+                <th class="france">🇫🇷 France</th>
+            </tr>
+            <tr>
+                <td>System Type</td>
+                <td>Presidential</td>
+                <td>Parliamentary</td>
+                <td>Parliamentary</td>
+                <td>Semi-Presidential</td>
+            </tr>
+            <tr>
+                <td>Lower Chamber</td>
+                <td>House of Reps (435)</td>
+                <td>House of Commons (659)</td>
+                <td>Bundestag (600)</td>
+                <td>National Assembly (577)</td>
+            </tr>
+            <tr>
+                <td>Upper Chamber</td>
+                <td>Senate (100)</td>
+                <td>House of Lords (~1200)</td>
+                <td>Bundesrat (69)</td>
+                <td>Senate (321)</td>
+            </tr>
+            <tr>
+                <td>Electoral System</td>
+                <td>Majoritarian</td>
+                <td>Majoritarian</td>
+                <td>Mixed (2 votes)</td>
+                <td>Majoritarian (2 rounds)</td>
+            </tr>
+            <tr>
+                <td>Head of State</td>
+                <td>President</td>
+                <td>Monarch</td>
+                <td>President</td>
+                <td>President</td>
+            </tr>
+            <tr>
+                <td>Head of Govt</td>
+                <td>President (same)</td>
+                <td>Prime Minister</td>
+                <td>Chancellor</td>
+                <td>Prime Minister</td>
+            </tr>
+            <tr>
+                <td>Upper Dissolved?</td>
+                <td>❌ NO</td>
+                <td>❌ NO</td>
+                <td>❌ NO</td>
+                <td>❌ NO</td>
+            </tr>
+            <tr>
+                <td>Special Feature</td>
+                <td>Impeachment</td>
+                <td>Lords = symbolic</td>
+                <td>Constructive no-confidence</td>
+                <td>Cohabitation</td>
+            </tr>
+        </table>
+        
+        <div class="key-point">
+            <span class="icon">📌</span>
+            <span><strong>Germany's "Constructive non-confidence":</strong> Government can't be dismissed unless there's a replacement Chancellor ready. No government falls without an alternative!</span>
+        </div>
+    </div>
+
+    <!-- SECTION 7: QUICK FACTS -->
+    <div id="facts" class="section section-orange">
+        <h2><span class="emoji">⚡</span> Last-Minute Facts</h2>
+        
+        <div class="facts-grid">
+            <div class="facts-box">
+                <h4 style="color: #2ecc71;">✅ REMEMBER</h4>
+                <ul>
+                    <li>✦ USA = only PURE presidential system</li>
+                    <li>✦ UK = only PURE parliamentary system</li>
+                    <li>✦ France Senate CANNOT be dissolved</li>
+                    <li>✦ Germany = CONSTRUCTIVE no-confidence</li>
+                    <li>✦ Romania = consensual + semi-presidential</li>
+                    <li>✦ UK House of Lords = SYMBOLIC only</li>
+                    <li>✦ Easton: Inputs = Demands + Support</li>
+                    <li>✦ 90%+ of laws come from GOVERNMENT</li>
+                </ul>
+            </div>
+            
+            <div class="facts-box">
+                <h4 style="color: #e74c3c;">❌ COMMON MISTAKES</h4>
+                <ul>
+                    <li>✦ Inputs ≠ Feedback (Easton)</li>
+                    <li>✦ Lijphart ≠ Sartori (criteria vs parties)</li>
+                    <li>✦ UK electoral = MAJORITARIAN not proportional</li>
+                    <li>✦ Upper chambers = generally NOT dissolvable</li>
+                    <li>✦ Overlapping membership = SECONDARY criterion</li>
+                    <li>✦ Rae ≠ Meny (electoral traits vs party origins)</li>
+                    <li>✦ Germany = Mixed system, not proportional</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- KEY QUOTES -->
+        <div class="quote">
+            "When the legislative and executive powers are united in the same person, or in the same body of magistrates, <strong>there can be no liberty</strong>."
+            <div class="author">— Montesquieu</div>
+        </div>
+        
+        <div class="quote">
+            "Power tends to corrupt, and <strong>absolute power corrupts absolutely</strong>."
+            <div class="author">— Lord Acton</div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div class="crown">👑</div>
+        <p style="font-size: 1.3rem; margin-bottom: 10px;">Good luck on your exam, Your Majesty!</p>
+        <p style="color: #888;">You have all the knowledge you need. Trust your preparation!</p>
+        <p style="margin-top: 20px; color: #555; font-size: 0.9rem;">Comparative Politics and Institutions — Professor Naumescu</p>
+    </div>
+
+</body>
+</html>
